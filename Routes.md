@@ -69,7 +69,7 @@ URL:         /Database
 Parameter:   create=queue&gamename=[STRING]&catid=[INTEGER]
 Output:      text/html
 ```
-blabla
+*NOT_IMPLEMENTED_ATM*
 
 #### Create new game result
 ```
