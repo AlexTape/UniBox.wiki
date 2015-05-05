@@ -6,6 +6,8 @@ UniBox is an simple and easy to use messaging system implementing custom "games"
 
 UniBoxManual [Read](http://alextape.gitbooks.io/unibox/content/) [Download](https://www.gitbook.com/download/pdf/book/alextape/unibox)
 
+or visit the [GitHubWiki](https://github.com/AlexTape/UniBox/wiki)
+
 ## Introduction
 
 The UniBox backend is connecting various gaming clients via http based network connections. Basically it consists of a Servlet Stack linked to a MySQL database (to store user names, passwords, rankings), an easy to use client API and a core library, to cover cross-package dependencies.
